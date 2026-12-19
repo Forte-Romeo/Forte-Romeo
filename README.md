@@ -168,12 +168,14 @@ I value:
 
 ---
 
+<div align="center">
+
 ## Let's Connect
 
 I'm interested in connecting with developers, engineers,
 builders, and people working on meaningful technology.
 
-<p align="left">
+<p align="center">
   <a href="https://forteromeo.dev">
     <img src="https://img.shields.io/badge/Website-forteromeo.dev-181818?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/>
   </a>
@@ -181,6 +183,8 @@ builders, and people working on meaningful technology.
     <img src="https://img.shields.io/badge/LinkedIn-Ferguson_Romeo-181818?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
+
+</div>
 
 ---
 
